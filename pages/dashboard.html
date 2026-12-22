@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Netz Vissen</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../styles/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+            <a href="../index.html" class="brand">
+                <i class="fa-solid fa-computer"></i>
+                <span>Netz <b>Vissen</b></span>
+            </a>
+
+           <button class="menu-toggle" id="menuToggle"
+        aria-label="Abrir ou fechar menu"
+        aria-expanded="true">
+    <i class="fa-solid fa-bars"></i>
+</button>
+        </div>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <h4>Henriques João</h4>
+                <span>Desenvolvedor</span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <span class="nav-title">MENU PRINCIPAL</span>
+
+            <a href="#inicio" class="nav-link active">
+                <i class="fa-solid fa-chart-pie"></i>
+                Dashboard
+            </a>
+
+            <a href="#programacao" class="nav-link">
+                <i class="fa-solid fa-code"></i>
+                Programação
+            </a>
+
+            <a href="#projetos" class="nav-link">
+                <i class="fa-solid fa-folder-open"></i>
+                Meus Projetos
+            </a>
+
+            <a href="#linguagens" class="nav-link">
+                <i class="fa-solid fa-laptop-code"></i>
+                Linguagens
+            </a>
+
+            <a href="#recursos" class="nav-link">
+                <i class="fa-solid fa-book-open"></i>
+                Recursos
+            </a>
+
+            <span class="nav-title">CONTA</span>
+
+            <a href="#perfil" class="nav-link">
+                <i class="fa-solid fa-user-gear"></i>
+                Meu Perfil
+            </a>
+
+            <a href="#definicoes" class="nav-link">
+                <i class="fa-solid fa-gear"></i>
+                Definições
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <div class="sidebar-help">
+                <i class="fa-solid fa-circle-question"></i>
+                <div>
+                    <strong>Precisa de ajuda?</strong>
+                    <small>Consulte os nossos recursos.</small>
+                </div>
+            </div>
+
+            <a href="./login.html" class="logout-link">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Terminar sessão
+            </a>
+
+        </div>
+
+    </aside>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="main-content" id="inicio">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Bem-vindo ao seu espaço de desenvolvimento.</p>
+                </div>
+
+            </div>
+
+            <div class="topbar-right">
+
+                <button class="notification-btn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </button>
+
+                <div class="topbar-user">
+                    <div class="small-avatar">HJ</div>
+
+                    <div>
+                        <strong>Henriques João</strong>
+                        <small>Administrador</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- BOAS-VINDAS -->
+        <section class="welcome-section">
+
+            <div>
+                <span class="welcome-label">PAINEL DE CONTROLO</span>
+
+                <h1>Olá, Henriques! 👋</h1>
+
+                <p>
+                    Explore ferramentas, desenvolva projetos e transforme
+                    as suas ideias em soluções tecnológicas.
+                </p>
+            </div>
+
+            <a href="#programacao" class="primary-btn">
+                <i class="fa-solid fa-code"></i>
+                Começar a programar
+            </a>
+
+        </section>
+
+        <!-- ESTATÍSTICAS -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">
+                    <i class="fa-solid fa-folder-open"></i>
+                </div>
+                <div>
+                    <span>Projetos</span>
+                    <h2>12</h2>
+                    <small>Projetos registados</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                    <span>Linhas de código</span>
+                    <h2>8.450</h2>
+                    <small>Total desenvolvido</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <div>
+                    <span>Projetos concluídos</span>
+                    <h2>08</h2>
+                    <small>Trabalhos finalizados</small>
+                </div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+                <div>
+                    <span>Em desenvolvimento</span>
+                    <h2>04</h2>
+                    <small>Projetos em andamento</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- PROGRAMAÇÃO -->
+        <section class="content-section" id="programacao">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">DESENVOLVIMENTO</span>
+                    <h2>Centro de Programação</h2>
+                    <p>As suas ferramentas para criar soluções digitais.</p>
+                </div>
+            </div>
+
+            <div class="programming-grid">
+
+                <div class="programming-card">
+                    <div class="language-icon html">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Estruture páginas web modernas e acessíveis.</p>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+                        Aprender HTML
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="programming-card">
+                    <div class="language-icon css">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Desenvolva interfaces elegantes e responsivas.</p>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank">
+                        Aprender CSS
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="programming-card">
+                    <div class="language-icon javascript">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Adicione interatividade às suas aplicações.</p>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank">
+                        Aprender JavaScript
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+                <div class="programming-card">
+                    <div class="language-icon python">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Crie aplicações e automatize tarefas.</p>
+                    <a href="https://docs.python.org/pt-br/3/" target="_blank">
+                        Aprender Python
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="content-section" id="projetos">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">ORGANIZAÇÃO</span>
+                    <h2>Meus Projetos</h2>
+                    <p>Acompanhe os seus trabalhos recentes.</p>
+                </div>
+
+                <button class="outline-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    Novo projeto
+                </button>
+            </div>
+
+            <div class="projects-table-wrapper">
+
+                <table class="projects-table">
+
+                    <thead>
+                        <tr>
+                            <th>Projeto</th>
+                            <th>Tecnologia</th>
+                            <th>Estado</th>
+                            <th>Progresso</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>
+                                <div class="project-name">
+                                    <i class="fa-solid fa-globe"></i>
+                                    Website institucional
+                                </div>
+                            </td>
+                            <td>HTML / CSS</td>
+                            <td><span class="status completed">Concluído</span></td>
+                            <td>
+                                <div class="progress">
+                                    <div style="width:100%"></div>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="project-name">
+                                    <i class="fa-solid fa-cart-shopping"></i>
+                                    Sistema de vendas
+                                </div>
+                            </td>
+                            <td>PHP / MySQL</td>
+                            <td><span class="status ongoing">Em andamento</span></td>
+                            <td>
+                                <div class="progress">
+                                    <div style="width:65%"></div>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <div class="project-name">
+                                    <i class="fa-solid fa-mobile-screen"></i>
+                                    Aplicação móvel
+                                </div>
+                            </td>
+                            <td>JavaScript</td>
+                            <td><span class="status pending">Pendente</span></td>
+                            <td>
+                                <div class="progress">
+                                    <div style="width:20%"></div>
+                                </div>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- EDITOR DE CÓDIGO -->
+        <section class="content-section" id="recursos">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">PRÁTICA</span>
+                    <h2>Laboratório de Código</h2>
+                    <p>Um exemplo para experimentar programação.</p>
+                </div>
+            </div>
+
+            <div class="code-editor">
+
+                <div class="editor-header">
+                    <div class="editor-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <span>index.html</span>
+                    <span class="editor-language">HTML</span>
+                </div>
+
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt"&gt;
+&lt;head&gt;
+    &lt;title&gt;Netz Vissen&lt;/title&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+    &lt;h1&gt;Olá, mundo!&lt;/h1&gt;
+
+    &lt;p&gt;Bem-vindo à Netz Vissen.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+                <div class="editor-footer">
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Exemplo de código HTML
+                    </span>
+
+                    <button id="copyCode">
+                        <i class="fa-regular fa-copy"></i>
+                        Copiar código
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LINGUAGENS -->
+        <section class="content-section" id="linguagens">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">TECNOLOGIAS</span>
+                    <h2>Linguagens de Programação</h2>
+                    <p>Explore diferentes tecnologias.</p>
+                </div>
+            </div>
+
+            <div class="language-list">
+
+                <div class="language-item">
+                    <i class="fa-brands fa-html5 html-color"></i>
+                    <div>
+                        <strong>HTML5</strong>
+                        <small>Estrutura Web</small>
+                    </div>
+                </div>
+
+                <div class="language-item">
+                    <i class="fa-brands fa-css3-alt css-color"></i>
+                    <div>
+                        <strong>CSS3</strong>
+                        <small>Estilização Web</small>
+                    </div>
+                </div>
+
+                <div class="language-item">
+                    <i class="fa-brands fa-js js-color"></i>
+                    <div>
+                        <strong>JavaScript</strong>
+                        <small>Desenvolvimento Web</small>
+                    </div>
+                </div>
+
+                <div class="language-item">
+                    <i class="fa-brands fa-python python-color"></i>
+                    <div>
+                        <strong>Python</strong>
+                        <small>Desenvolvimento Geral</small>
+                    </div>
+                </div>
+
+                <div class="language-item">
+                    <i class="fa-brands fa-php php-color"></i>
+                    <div>
+                        <strong>PHP</strong>
+                        <small>Backend</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>
+                &copy; 2026 Netz Vissen.
+                Todos os direitos reservados.
+            </p>
+
+            <span>
+                Desenvolvido com
+                <i class="fa-solid fa-heart"></i>
+            </span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="../scripts/dashboard.js"></script>
+
+</body>
+</html>

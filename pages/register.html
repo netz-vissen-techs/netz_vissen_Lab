@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Criar Conta | Netz Vissen</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../styles/register.css">
+</head>
+
+<body>
+
+    <main class="register-container">
+
+        <div class="register-card">
+
+            <a href="../index.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar ao início
+            </a>
+
+            <div class="register-header">
+
+                <div class="register-logo">
+                    <i class="fa-solid fa-computer"></i>
+                </div>
+
+                <h1>Netz <b>Vissen</b></h1>
+
+                <p>Crie a sua conta</p>
+
+                <span>
+                    Junte-se a nós e descubra novas possibilidades.
+                </span>
+
+            </div>
+
+            <form action="#" method="POST" id="registerForm">
+
+                <!-- NOME -->
+
+                <div class="input-group">
+                    <label for="fullname">Nome completo</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Introduza o seu nome completo"
+                            autocomplete="name"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- EMAIL -->
+
+                <div class="input-group">
+                    <label for="email">Endereço de e-mail</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="exemplo@email.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- TELEFONE -->
+
+                <div class="input-group">
+                    <label for="phone">Número de telefone</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-phone"></i>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+258 84 000 0000"
+                            autocomplete="tel"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- PASSWORD -->
+
+                <div class="input-group">
+                    <label for="password">Palavra-passe</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Crie uma palavra-passe"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+
+                        <i class="fa-solid fa-eye toggle-password"
+                           data-target="password"></i>
+                    </div>
+
+                    <small class="input-hint">
+                        Utilize pelo menos 8 caracteres.
+                    </small>
+                </div>
+
+                <!-- CONFIRMAR PASSWORD -->
+
+                <div class="input-group">
+                    <label for="confirmPassword">
+                        Confirmar palavra-passe
+                    </label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Repita a palavra-passe"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <i class="fa-solid fa-eye toggle-password"
+                           data-target="confirmPassword"></i>
+                    </div>
+                </div>
+
+                <!-- TERMOS -->
+
+                <div class="terms-group">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        name="terms"
+                        required
+                    >
+
+                    <label for="terms">
+                        Li e aceito os
+                        <a href="./termos.html">Termos e Condições</a>
+                        e a
+                        <a href="./privacidade.html">Política de Privacidade</a>.
+                    </label>
+
+                </div>
+
+                <!-- BOTÃO -->
+
+                <button type="submit" class="register-btn">
+
+                    Criar conta
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+            <!-- LOGIN -->
+
+            <div class="login-link">
+
+                <p>Já possui uma conta?</p>
+
+                <a href="./login.html">Entrar na minha conta</a>
+
+            </div>
+
+            <!-- FOOTER -->
+
+            <div class="register-footer">
+
+                <p>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Os seus dados merecem segurança e privacidade.
+                </p>
+
+                <span>
+                    &copy; 2026 Netz Vissen. Todos os direitos reservados.
+                </span>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+
+        // Mostrar e ocultar palavras-passe
+
+        document.querySelectorAll('.toggle-password').forEach(icon => {
+
+            icon.addEventListener('click', function () {
+
+                const input = document.getElementById(this.dataset.target);
+
+                const isPassword = input.type === 'password';
+
+                input.type = isPassword ? 'text' : 'password';
+
+                this.classList.toggle('fa-eye');
+                this.classList.toggle('fa-eye-slash');
+
+            });
+
+        });
+
+        // Validar confirmação da palavra-passe
+
+        const form = document.getElementById('registerForm');
+
+        const password = document.getElementById('password');
+
+        const confirmPassword = document.getElementById('confirmPassword');
+
+        confirmPassword.addEventListener('input', function () {
+            this.setCustomValidity(
+                this.value === password.value
+                    ? ''
+                    : 'As palavras-passe não coincidem.'
+            );
+        });
+
+        password.addEventListener('input', function () {
+            confirmPassword.setCustomValidity(
+                confirmPassword.value === '' ||
+                confirmPassword.value === this.value
+                    ? ''
+                    : 'As palavras-passe não coincidem.'
+            );
+        });
+
+        form.addEventListener('submit', function (event) {
+
+            if (password.value !== confirmPassword.value) {
+                event.preventDefault();
+
+                confirmPassword.setCustomValidity(
+                    'As palavras-passe não coincidem.'
+                );
+
+                confirmPassword.reportValidity();
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

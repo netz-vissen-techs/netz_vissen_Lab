@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Entrar | Netz Vissen</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../styles/login.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <div class="login-card">
+
+            <a href="../index.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Voltar ao início
+            </a>
+
+            <div class="login-header">
+
+                <div class="login-logo">
+                    <i class="fa-solid fa-computer"></i>
+                </div>
+
+                <h1>Netz <b>Vissen</b></h1>
+
+                <p>Bem-vindo de volta!</p>
+
+                <span>
+                    Entre na sua conta para continuar.
+                </span>
+
+            </div>
+
+            <form action="#" method="POST">
+
+                <div class="input-group">
+                    <label for="email">Endereço de e-mail</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="exemplo@email.com"
+                            autocomplete="email"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="password">Palavra-passe</label>
+
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Introduza a sua palavra-passe"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <i class="fa-solid fa-eye toggle-password"
+                           id="togglePassword"></i>
+                    </div>
+                </div>
+
+                <div class="form-options">
+
+                    <label class="remember">
+                        <input type="checkbox" name="remember">
+                        Lembrar-me
+                    </label>
+
+                    <a href="./recuperar-password.html">
+                        Esqueceu-se da palavra-passe?
+                    </a>
+
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Entrar na conta
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </form>
+
+            <div class="register-link">
+                <p>Ainda não tem uma conta?</p>
+                <a href="register.html">Criar uma conta</a>
+            </div>
+
+            <div class="login-footer">
+                <p>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    A sua segurança é a nossa prioridade.
+                </p>
+
+                <span>&copy; 2026 Netz Vissen. Todos os direitos reservados.</span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script>
+        const togglePassword = document.getElementById('togglePassword');
+        const password = document.getElementById('password');
+
+        togglePassword.addEventListener('click', function () {
+
+            const isPassword = password.type === 'password';
+
+            password.type = isPassword ? 'text' : 'password';
+
+            this.classList.toggle('fa-eye');
+            this.classList.toggle('fa-eye-slash');
+
+        });
+    </script>
+
+</body>
+</html>
