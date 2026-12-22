@@ -31,7 +31,7 @@ section.wrap, .band { padding-block: clamp(3.5rem, 8vw, 6rem); }
 .btn:hover { filter: brightness(1.1); }
 .btn-outline { background: transparent; color: #fff; }
 
-.hero { background: radial-gradient(circle at 85% 30%, transparent 0 110px, #ffffff14 111px 112px, transparent 113px 210px, #ffffff10 211px 212px, transparent 213px 320px, #ffffff0c 321px 322px, transparent 323px), var(--navy); color: #fff; padding-block: clamp(4.5rem, 12vw, 9rem); }
+.hero { background-image: url('hero-bg.svg'); background-size: cover; background-repeat: no-repeat; background: radial-gradient(circle at 85% 30%, transparent 0 110px, #ffffff14 111px 112px, transparent 113px 210px, #ffffff10 211px 212px, transparent 213px 320px, #ffffff0c 321px 322px, transparent 323px), var(--navy); color: #fff; padding-block: clamp(4.5rem, 12vw, 9rem); }
 .hero h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); max-width: 17ch; }
 .hero p { max-width: 58ch; margin: 1.5rem 0 2rem; font-size: 1.2rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 1rem; }
